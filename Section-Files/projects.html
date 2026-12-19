@@ -8,6 +8,17 @@
     <title>Projects - Jaisal Mehta</title>
     <link rel="icon" href="/Images/apple-touch-icon.png">
     <link rel="stylesheet" href="/style.css">
+    <script>
+        (function () {
+            try {
+                const theme = localStorage.getItem('jmehta-theme');
+                document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+            } catch (error) {
+                document.documentElement.dataset.theme = 'dark';
+            }
+        })();
+    </script>
+    <script src="/theme.js" defer></script>
 </head>
 
 <body>
@@ -19,9 +30,6 @@
                 <h1 class="site-title">
                     <a href="/index.html">Jaisal Mehta</a>
                 </h1>
-                <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-expanded="false">
-                    ☰
-                </button>
                 <nav class="nav-desktop" aria-label="Main navigation">
                     <ul class="horizontal-list">
                         <li><a href="/index.html">Home</a></li>
@@ -30,6 +38,14 @@
                         <li><a href="/Section-Files/resume.html">Resume</a></li>
                     </ul>
                 </nav>
+                <div class="header-actions">
+                    <button class="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+                        <span class="theme-toggle-icon" aria-hidden="true">☀</span>
+                    </button>
+                    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-expanded="false">
+                        ☰
+                    </button>
+                </div>
             </div>
             <nav class="nav-menu" id="mobileMenu" aria-label="Mobile navigation">
                 <ul class="vertical-list">
