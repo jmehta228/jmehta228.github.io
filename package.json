@@ -1,0 +1,7 @@
+{
+  "name": "jmehta228.github.io",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve -l 5501 ."
+  }
+}
