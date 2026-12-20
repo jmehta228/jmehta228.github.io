@@ -1,406 +1,174 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="View Jaisal Mehta's professional resume - Computer Science graduate with expertise in software engineering, data science, and full-stack development">
-    <title>Resume - Jaisal Mehta</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resume — Jaisal Mehta</title>
+    <meta name="description" content="Resume of Jaisal Mehta: B.S. in Computer Science, Indiana University Bloomington. Education, projects, certifications and technical skills.">
+    <link rel="canonical" href="https://jmehta228.github.io/resume">
+    <meta name="theme-color" content="#0a0b0d" data-dynamic>
+    <meta name="color-scheme" content="dark light">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jaisal Mehta">
+    <meta property="og:title" content="Resume — Jaisal Mehta">
+    <meta property="og:description" content="Resume of Jaisal Mehta: B.S. in Computer Science, Indiana University Bloomington. Education, projects, certifications and technical skills.">
+    <meta property="og:url" content="https://jmehta228.github.io/resume">
+    <meta property="og:image" content="https://jmehta228.github.io/assets/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jaisal Mehta — Software engineer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Resume — Jaisal Mehta">
+    <meta name="twitter:description" content="Resume of Jaisal Mehta: B.S. in Computer Science, Indiana University Bloomington. Education, projects, certifications and technical skills.">
+    <meta name="twitter:image" content="https://jmehta228.github.io/assets/img/og.jpg">
     <link rel="icon" href="/assets/img/apple-touch-icon.png">
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <script>
-        (function () {
-            try {
-                const theme = localStorage.getItem('jmehta-theme');
-                document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
-            } catch (error) {
-                document.documentElement.dataset.theme = 'dark';
-            }
-        })();
-    </script>
-    <script src="/assets/js/theme.js" defer></script>
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script>(function(){var r=document.documentElement,t;try{t=localStorage.getItem('jmehta-theme')}catch(e){}
+if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
+r.dataset.theme=t;r.classList.add('js')})();</script>
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <script src="/assets/js/app.js" defer></script>
 </head>
-
-<body>
-    <a href="#main-content" class="skip-nav">Skip to main content</a>
-
-    <div id="root">
-        <header class="header">
-            <div class="header-container">
-                <h1 class="site-title">
-                    <a href="/">Jaisal Mehta</a>
-                </h1>
-                <nav class="nav-desktop" aria-label="Main navigation">
-                    <ul class="horizontal-list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/projects">Projects</a></li>
-                        <li><a href="/certifications">Certifications</a></li>
-                        <li><a href="/resume" aria-current="page">Resume</a></li>
-                    </ul>
-                </nav>
-                <div class="header-actions">
-                    <button class="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
-                        <span class="theme-toggle-icon" aria-hidden="true">☀</span>
-                    </button>
-                    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-expanded="false">
-                        ☰
-                    </button>
-                </div>
-            </div>
-            <nav class="nav-menu" id="mobileMenu" aria-label="Mobile navigation">
-                <ul class="vertical-list">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/projects">Projects</a></li>
-                    <li><a href="/certifications">Certifications</a></li>
-                    <li><a href="/resume" aria-current="page">Resume</a></li>
-                </ul>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+    <div class="container">
+        <div class="site-header__bar">
+            <a class="brand" href="/" aria-label="Jaisal Mehta">
+                <span class="brand__mark" aria-hidden="true">JM</span>
+                <span class="brand__name">Jaisal Mehta</span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <ul class="nav__list"><li><a class="nav__link" href="/projects"><span class="nav__num">01</span>Projects</a></li><li><a class="nav__link" href="/certifications"><span class="nav__num">02</span>Certifications</a></li><li><a class="nav__link" href="/resume" aria-current="page"><span class="nav__num">03</span>Resume</a></li></ul>
             </nav>
-        </header>
+            <div class="header-actions">
+                <button class="search-btn" type="button" data-open-palette aria-label="Search and navigate (Command K)">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><span class="kbd" aria-hidden="true">⌘K</span>
+                </button>
+                <button class="icon-btn search-icon-btn" type="button" data-open-palette aria-label="Search and navigate"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+                <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme"><svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+                <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg class="icon icon--menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+            <a class="mobile-nav__link" href="/projects"><span class="mono">01</span>Projects</a><a class="mobile-nav__link" href="/certifications"><span class="mono">02</span>Certifications</a><a class="mobile-nav__link" href="/resume" aria-current="page"><span class="mono">03</span>Resume</a>
+            <div class="mobile-nav__cta">
+                <a class="btn" href="/assets/docs/Jaisal-Mehta-Resume.pdf" target="_blank" rel="noopener">Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a>
+            </div>
+        </nav>
+    </div>
+</header>
+    <main id="main">
 
-        <main id="main-content">
-            <section id="resume">
-                <div class="portfolio-container">
-                    <div class="portfolio-content">
-                        <header class="portfolio-header">
-                            <h1 class="page-title">Resume</h1>
-                            <p class="page-subtitle">B.S. in Computer Science | Aspiring Software Engineer</p>
-                            <div class="resume-download">
-                                <a href="/assets/docs/Jaisal-Mehta-Resume.pdf"
-                                   target="_blank"
-                                   class="resume-download-btn"
-                                   aria-label="Download Jaisal Mehta's Resume PDF">
-                                    Download Resume (PDF)
-                                </a>
-                            </div>
-                        </header>
-
-                        <div class="resume-card">
-                            <div class="resume-grid">
-                                <!-- Contact Section -->
-                                <article class="resume-section">
-                                    <div class="resume-container">
-                                        <header class="resume-header">
-                                            <h2 class="resume-title">Contact Information</h2>
-                                        </header>
-                                        <div class="resume-content">
-                                            <div class="contact-info-grid">
-                                                <div class="contact-item">
-                                                    <strong>Email:</strong>
-                                                    <a href="mailto:mehtajaisal05@gmail.com">mehtajaisal05@gmail.com</a>
-                                                </div>
-                                                <div class="contact-item">
-                                                    <strong>Phone:</strong>
-                                                    <a href="tel:+1-847-877-3254">+1 (847) 877-3254</a>
-                                                </div>
-                                                <div class="contact-item">
-                                                    <strong>LinkedIn:</strong>
-                                                    <a href="https://www.linkedin.com/in/jaisal-mehta/"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">linkedin.com/in/jaisal-mehta</a>
-                                                </div>
-                                                <div class="contact-item">
-                                                    <strong>GitHub:</strong>
-                                                    <a href="https://github.com/jmehta228"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">github.com/jmehta228</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </article>
-
-                                <!-- Education Section -->
-                                <article class="resume-section">
-                                    <div class="resume-container">
-                                        <header class="resume-header">
-                                            <h2 class="resume-title">Education</h2>
-                                        </header>
-                                        <div class="resume-content">
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">Bachelor of Science in Computer Science</h3>
-                                                <p class="resume-item-subtitle">Indiana University - Bloomington</p>
-                                                <p class="resume-item-date">Graduated 2025</p>
-                                                <div class="resume-item-details">
-                                                    <p><strong>Minors:</strong> Business, Data Science, Systems Engineering</p>
-                                                    <p><strong>Relevant Coursework:</strong> Object Oriented Programming, Discrete Structures, Data Structures and Algorithms, Systems Programming in Unix,
-                                                                                                iOS Application Development, Computer Structures, Advanced Algorithms, Introduction to Computer Networks, Introduction to Data
-                                                                                                Analysis and Mining, Data Representation, Introduction to Statistical Inference, The Computer in Business</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </article>
-
-                                <!-- Certifications Section -->
-                                <article class="resume-section">
-                                    <div class="resume-container">
-                                        <header class="resume-header">
-                                            <h2 class="resume-title">Certifications</h2>
-                                        </header>
-                                        <div class="resume-content">
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://www.credly.com/badges/b2dd1402-bbd6-4414-9134-46d15e126607/public_url"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        AWS Educate Introduction to Generative AI ⬈
-                                                    </a>
-                                                </h3>
-                                            </div>
-                                        </div>
-                                        <div class="resume-content">
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://www.credly.com/badges/1a0213b3-ee6e-417b-a3e5-dc58d82120f3/public_url"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        AWS Educate Machine Learning Foundations ⬈
-                                                    </a>
-                                                </h3>
-                                            </div>
-                                        </div>
-                                        <div class="resume-content">
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://www.credly.com/badges/acd76657-3886-49b9-b617-56a5d040dc83/public_url"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        AWS Educate Introduction to Cloud 101 ⬈
-                                                    </a>
-                                                </h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </article>
-
-                                <!-- Projects Highlights Section -->
-                                <article class="resume-section">
-                                    <div class="resume-container">
-                                        <header class="resume-header">
-                                            <h2 class="resume-title">Technical Projects</h2>
-                                        </header>
-                                        <div class="resume-content">
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://jmehta228.github.io/resume"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        SubTracker (In-Progress) ⬈
-                                                    </a>
-                                                </h3>
-                                                <div class="tech-list">
-                                                    <span class="tech-tag">MongoDB</span>
-                                                    <span class="tech-tag">Express.js</span>
-                                                    <span class="tech-tag">Angular</span>
-                                                    <span class="tech-tag">Node.js</span>
-                                                    <span class="tech-tag">Plaid API</span>
-                                                </div>
-                                                <p class="resume-item-description">Developing a full-stack subscription tracker with Angular, Node.js, Express, and MongoDB, integrating Plaid API to identify recurring transactions and display spend summaries in a responsive dashboard</p>
-                                            </div>
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://github.com/jmehta228/Stock-Price-Prediction/tree/main"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        Stock Price Prediction System ⬈
-                                                    </a>
-                                                </h3>
-                                                <div class="tech-list">
-                                                    <span class="tech-tag">Python</span>
-                                                    <span class="tech-tag">Scikit-learn</span>
-                                                    <span class="tech-tag">TensorFlow</span>
-                                                    <span class="tech-tag">Linear Regression</span>
-                                                    <span class="tech-tag">LSTM</span>
-                                                    <span class="tech-tag">Jupyter Notebook</span>
-                                                </div>
-                                                <p class="resume-item-description">AI-powered financial forecasting system comparing linear regression and LSTM deep learning models with yfinance API integration</p>
-                                            </div>
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://github.com/jmehta228/Task-Manager"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        Task Manager Web Application ⬈
-                                                    </a>
-                                                </h3>
-                                                <div class="tech-list">
-                                                    <span class="tech-tag">Java</span>
-                                                    <span class="tech-tag">Spring Boot</span>
-                                                    <span class="tech-tag">React</span>
-                                                    <span class="tech-tag">MongoDB</span>
-                                                </div>
-                                                <p class="resume-item-description">Full-stack web application with user authentication, CRUD operations, and RESTful API architecture for personal task management</p>
-                                            </div>
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://github.com/jmehta228/Brain-Tumor-Classification"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        Brain Tumor Classification ⬈
-                                                    </a>
-                                                </h3>
-                                                <div class="tech-list">
-                                                    <span class="tech-tag">Python</span>
-                                                    <span class="tech-tag">OpenCV</span>
-                                                    <span class="tech-tag">Scikit-learn</span>
-                                                    <span class="tech-tag">K-NN</span>
-                                                </div>
-                                                <p class="resume-item-description">Medical imaging classification system using machine learning to identify brain tumor types from MRI scans with 4-category classification</p>
-                                            </div>
-                                            <div class="resume-item">
-                                                <h3 class="resume-item-title">
-                                                    <a href="https://github.com/jmehta228/Simple-Data-Pipeline/tree/main"
-                                                       target="_blank"
-                                                       rel="noopener noreferrer">
-                                                        Simple Data Pipeline ⬈
-                                                    </a>
-                                                </h3>
-                                                <div class="tech-list">
-                                                    <span class="tech-tag">Python</span>
-                                                    <span class="tech-tag">MySQL</span>
-                                                    <span class="tech-tag">REST API</span>
-                                                </div>
-                                                <p class="resume-item-description">Built a Python ETL pipeline to load real-time WeatherAPI data into MySQL with flexible city or zipcode-based retrieval</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </article>
-
-                                <!-- Technical Skills Section -->
-                                <article class="resume-section">
-                                    <div class="resume-container">
-                                        <header class="resume-header">
-                                            <h2 class="resume-title">Technical Skills</h2>
-                                        </header>
-                                        <div class="resume-content">
-                                            <div class="skills-grid">
-                                                <div class="skill-category">
-                                                    <h3 class="skill-category-title">Programming Languages</h3>
-                                                    <div class="tech-list">
-                                                        <span class="tech-tag">Java</span>
-                                                        <span class="tech-tag">Python</span>
-                                                        <span class="tech-tag">R</span>
-                                                        <span class="tech-tag">SQL</span>
-                                                        <span class="tech-tag">Swift</span>
-                                                        <span class="tech-tag">C</span>
-                                                        <span class="tech-tag">HTML</span>
-                                                        <span class="tech-tag">CSS</span>
-                                                        <span class="tech-tag">JavaScript</span>
-                                                    </div>
-                                                </div>
-                                                <div class="skill-category">
-                                                    <h3 class="skill-category-title">Technologies & Frameworks</h3>
-                                                    <div class="tech-list">
-                                                        <span class="tech-tag">MySQL</span>
-                                                        <span class="tech-tag">MongoDB</span>
-                                                        <span class="tech-tag">Spring Boot</span>
-                                                        <span class="tech-tag">React.js</span>
-                                                        <span class="tech-tag">Angular.js</span>
-                                                        <span class="tech-tag">REST API</span>
-                                                        <span class="tech-tag">Git</span>
-                                                        <span class="tech-tag">GitHub</span>
-                                                    </div>
-                                                </div>
-                                                <div class="skill-category">
-                                                    <h3 class="skill-category-title">Tools & Platforms</h3>
-                                                    <div class="tech-list">
-                                                        <span class="tech-tag">IntelliJ IDEA</span>
-                                                        <span class="tech-tag">PyCharm</span>
-                                                        <span class="tech-tag">Xcode</span>
-                                                        <span class="tech-tag">Visual Studio Code</span>
-                                                        <span class="tech-tag">Postman</span>
-                                                        <span class="tech-tag">Jupyter Notebook</span>
-                                                        <span class="tech-tag">MySQL Workbench</span>
-                                                        <span class="tech-tag">MongoDB Compass/Atlas</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </article>
-                            </div>
+        <section class="page-head" aria-labelledby="page-h">
+            <div class="container">
+                <div class="section-head reveal">
+            <p class="eyebrow"><b>03</b> Resume</p>
+            <h1 id="page-h">Resume</h1>
+            <p class="lede">B.S. in Computer Science | Aspiring Software Engineer</p>
+        </div>
+                <p class="reveal" style="margin-top:var(--s-4)"><a class="btn btn--primary" href="/assets/docs/Jaisal-Mehta-Resume.pdf" target="_blank" rel="noopener">Download Resume (PDF) <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a></p>
+            </div>
+        </section>
+        <section class="section" style="padding-top:var(--s-8)">
+            <div class="container">
+                <p class="eyebrow group-label reveal">Contact Information</p>
+                <div class="timeline"><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Contact</span><span class="mono">Get in touch</span></div><div><div class="kv">
+                    <a href="mailto:mehtajaisal05@gmail.com">mehtajaisal05@gmail.com</a>
+                    <a href="tel:+1-847-877-3254">+1 (847) 877-3254</a>
+                    <a href="https://www.linkedin.com/in/jaisal-mehta/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jaisal-mehta</a>
+                    <a href="https://github.com/jmehta228" target="_blank" rel="noopener noreferrer">github.com/jmehta228</a>
+                </div></div></div></div>
+                <p class="eyebrow group-label reveal">Education</p>
+                <div class="timeline"><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Graduated 2025</span><span class="mono">Bloomington, IN</span></div><div><h2>Bachelor of Science in Computer Science</h2>
+                    <p class="t-row__org">Indiana University - Bloomington</p>
+                    <ul class="dash-list">
+                        <li>Minors: Business, Data Science, Systems Engineering</li>
+                        <li>Relevant coursework: Object Oriented Programming, Discrete Structures, Data Structures and Algorithms, Systems Programming in Unix, iOS Application Development, Computer Structures, Advanced Algorithms, Introduction to Computer Networks, Introduction to Data Analysis and Mining, Data Representation, Introduction to Statistical Inference, The Computer in Business</li>
+                    </ul></div></div></div>
+                <p class="eyebrow group-label reveal">Certifications</p>
+                <div class="timeline"><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Credly badge</span><span class="mono">AWS Educate</span></div><div><h2><a href="https://www.credly.com/badges/b2dd1402-bbd6-4414-9134-46d15e126607/public_url" target="_blank" rel="noopener noreferrer">AWS Educate Introduction to Generative AI<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2></div></div><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Credly badge</span><span class="mono">AWS Educate</span></div><div><h2><a href="https://www.credly.com/badges/1a0213b3-ee6e-417b-a3e5-dc58d82120f3/public_url" target="_blank" rel="noopener noreferrer">AWS Educate Machine Learning Foundations<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2></div></div><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Credly badge</span><span class="mono">AWS Educate</span></div><div><h2><a href="https://www.credly.com/badges/acd76657-3886-49b9-b617-56a5d040dc83/public_url" target="_blank" rel="noopener noreferrer">AWS Educate Introduction to Cloud 101<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2></div></div></div>
+                <p class="eyebrow group-label reveal">Technical Projects</p>
+                <div class="timeline"><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">In progress</span><span class="mono">Technical project</span></div><div><h2><a href="https://github.com/jmehta228/SubTracker" target="_blank" rel="noopener noreferrer">SubTracker (In-Progress)<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2>
+                    <p class="t-row__sum">Developing a full-stack subscription tracker with Angular, Node.js, Express, and MongoDB, integrating Plaid API to identify recurring transactions and display spend summaries in a responsive dashboard</p><ul class="pill-list" aria-label="Technologies"><li class="pill">MongoDB</li><li class="pill">Express.js</li><li class="pill">Angular</li><li class="pill">Node.js</li><li class="pill">Plaid API</li></ul></div></div><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Project</span><span class="mono">Technical project</span></div><div><h2><a href="https://github.com/jmehta228/Stock-Price-Prediction/tree/main" target="_blank" rel="noopener noreferrer">Stock Price Prediction System<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2>
+                    <p class="t-row__sum">AI-powered financial forecasting system comparing linear regression and LSTM deep learning models with yfinance API integration</p><ul class="pill-list" aria-label="Technologies"><li class="pill">Python</li><li class="pill">Scikit-learn</li><li class="pill">TensorFlow</li><li class="pill">Linear Regression</li><li class="pill">LSTM</li><li class="pill">Jupyter Notebook</li></ul></div></div><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Project</span><span class="mono">Technical project</span></div><div><h2><a href="https://github.com/jmehta228/Task-Manager" target="_blank" rel="noopener noreferrer">Task Manager Web Application<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2>
+                    <p class="t-row__sum">Full-stack web application with user authentication, CRUD operations, and RESTful API architecture for personal task management</p><ul class="pill-list" aria-label="Technologies"><li class="pill">Java</li><li class="pill">Spring Boot</li><li class="pill">React</li><li class="pill">MongoDB</li></ul></div></div><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Project</span><span class="mono">Technical project</span></div><div><h2><a href="https://github.com/jmehta228/Brain-Tumor-Classification" target="_blank" rel="noopener noreferrer">Brain Tumor Classification<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2>
+                    <p class="t-row__sum">Medical imaging classification system using machine learning to identify brain tumor types from MRI scans with 4-category classification</p><ul class="pill-list" aria-label="Technologies"><li class="pill">Python</li><li class="pill">OpenCV</li><li class="pill">Scikit-learn</li><li class="pill">K-NN</li></ul></div></div><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Project</span><span class="mono">Technical project</span></div><div><h2><a href="https://github.com/jmehta228/Simple-Data-Pipeline/tree/main" target="_blank" rel="noopener noreferrer">Simple Data Pipeline<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h2>
+                    <p class="t-row__sum">Built a Python ETL pipeline to load real-time WeatherAPI data into MySQL with flexible city or zipcode-based retrieval</p><ul class="pill-list" aria-label="Technologies"><li class="pill">Python</li><li class="pill">MySQL</li><li class="pill">REST API</li></ul></div></div></div>
+                <p class="eyebrow group-label reveal">Technical Skills</p>
+                <div class="timeline"><div class="t-row reveal" style="--d:0ms"><div class="t-row__meta"><span class="mono">Skills</span><span class="mono">Languages · Frameworks · Tools</span></div><div><div class="skill-group"><p class="mono">Programming Languages</p><ul class="pill-list" aria-label="Programming Languages"><li class="pill">Java</li><li class="pill">Python</li><li class="pill">R</li><li class="pill">SQL</li><li class="pill">Swift</li><li class="pill">C</li><li class="pill">HTML</li><li class="pill">CSS</li><li class="pill">JavaScript</li></ul></div><div class="skill-group"><p class="mono">Technologies & Frameworks</p><ul class="pill-list" aria-label="Technologies & Frameworks"><li class="pill">MySQL</li><li class="pill">MongoDB</li><li class="pill">Spring Boot</li><li class="pill">React.js</li><li class="pill">Angular.js</li><li class="pill">REST API</li><li class="pill">Git</li><li class="pill">GitHub</li></ul></div><div class="skill-group"><p class="mono">Tools & Platforms</p><ul class="pill-list" aria-label="Tools & Platforms"><li class="pill">IntelliJ IDEA</li><li class="pill">PyCharm</li><li class="pill">Xcode</li><li class="pill">Visual Studio Code</li><li class="pill">Postman</li><li class="pill">Jupyter Notebook</li><li class="pill">MySQL Workbench</li><li class="pill">MongoDB Compass/Atlas</li></ul></div></div></div></div>
+            </div>
+        </section>
+        <section class="section" id="contact" aria-labelledby="cta-h">
+        <div class="container">
+            <div class="cta reveal">
+                <div class="grid">
+                    <div class="c-5">
+                        <p class="eyebrow"><b>04</b> Contact</p>
+                        <h2 id="cta-h">Have a project idea?</h2>
+                        <p class="cta__lead">Feel free to contact me if you have any questions or would like to collaborate on a project!</p>
+                        <div class="cta__links">
+                            <a class="cta__mail" href="mailto:mehtajaisal05@gmail.com">mehtajaisal05@gmail.com</a>
+                            <div class="socials">
+        <a class="icon-btn" href="https://github.com/jmehta228" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21"/></svg></a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/jaisal-mehta/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></a>
+        <a class="icon-btn" href="mailto:mehtajaisal05@gmail.com" aria-label="Email Jaisal Mehta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
                         </div>
                     </div>
+                    <div class="c-7">
+                        <form class="form" data-ajax data-email="mehtajaisal05@gmail.com" action="https://formsubmit.co/ajax/mehtajaisal05@gmail.com" method="POST">
+                    <div class="field"><label for="cf-name">Name</label><input type="text" id="cf-name" name="name" required autocomplete="name"></div>
+                    <div class="field"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" required autocomplete="email"></div>
+                    <div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="5" required></textarea></div>
+                    <input type="hidden" name="_subject" value="New message from jmehta228.github.io">
+                    <input type="hidden" name="_template" value="table">
+                    <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <div class="form__row">
+                        <button class="btn btn--primary" type="submit">Send message <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+                        <p class="form__status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+                    </div>
                 </div>
-            </section>
-        </main>
-
-        <footer class="footer">
-            <div class="footer-container">
-                <nav class="footer-logos" aria-label="Social media links">
-                    <a href="https://github.com/jmehta228"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Visit Jaisal's GitHub profile">
-                        <img src="/assets/img/github.png"
-                             alt="GitHub"
-                             class="logo-section"
-                             width="40"
-                             height="40">
-                    </a>
-                    <a href="https://www.linkedin.com/in/jaisal-mehta/"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Visit Jaisal's LinkedIn profile">
-                        <img src="/assets/img/linkedin.png"
-                             alt="LinkedIn"
-                             class="logo-section"
-                             width="44"
-                             height="44">
-                    </a>
-                </nav>
-                <p class="footer-title">© 2024 Mehta Software Development. All Rights Reserved.</p>
             </div>
-        </footer>
+        </div>
+    </section>
+
+    </main>
+    <footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__top">
+            <div>
+                <a class="brand" href="/" aria-label="Jaisal Mehta"><span class="brand__mark" aria-hidden="true">JM</span><span>Jaisal Mehta</span></a>
+                <p class="site-footer__tag">Computer Science graduate building full-stack, data and AI projects.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <h2 class="mono">Pages</h2>
+                <a href="/">Home</a><a href="/projects">Projects</a><a href="/certifications">Certifications</a><a href="/resume">Resume</a><a href="/assets/docs/Jaisal-Mehta-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+            </nav>
+            <nav class="footer-nav" aria-label="Social">
+                <h2 class="mono">Elsewhere</h2>
+                <a href="https://github.com/jmehta228" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/jaisal-mehta/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:mehtajaisal05@gmail.com">Email</a>
+            </nav>
+        </div>
+        <div class="site-footer__bottom">
+            <span>© 2026 Mehta Software Development. All Rights Reserved.</span>
+            <a href="#top">Back to top ↑</a>
+        </div>
     </div>
-
-    <script>
-        function toggleMenu() {
-            const nav = document.querySelector('.nav-menu');
-            const hamburger = document.querySelector('.hamburger');
-            const isExpanded = nav.classList.contains('show');
-
-            nav.classList.toggle('show');
-            hamburger.setAttribute('aria-expanded', !isExpanded);
-        }
-
-        // Enhanced keyboard support and accessibility
-        document.addEventListener('DOMContentLoaded', function() {
-            const hamburger = document.querySelector('.hamburger');
-
-            if (hamburger) {
-                hamburger.addEventListener('keydown', function(e) {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        toggleMenu();
-                    }
-                });
-            }
-
-            // Close mobile menu when clicking outside
-            document.addEventListener('click', function(e) {
-                const nav = document.querySelector('.nav-menu');
-                const hamburger = document.querySelector('.hamburger');
-
-                if (nav && hamburger && !nav.contains(e.target) && !hamburger.contains(e.target)) {
-                    nav.classList.remove('show');
-                    hamburger.setAttribute('aria-expanded', 'false');
-                }
-            });
-
-            // Close mobile menu on escape key
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape') {
-                    const nav = document.querySelector('.nav-menu');
-                    const hamburger = document.querySelector('.hamburger');
-                    if (nav && hamburger) {
-                        nav.classList.remove('show');
-                        hamburger.setAttribute('aria-expanded', 'false');
-                    }
-                }
-            });
-        });
-    </script>
+</footer>
+    <dialog class="palette" id="palette" aria-label="Search and navigate">
+    <div class="palette__input-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" placeholder="Search pages, projects, certifications…" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-label="Search" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="palette__list" id="palette-list" role="listbox" aria-label="Results"></div>
+    <div class="palette__foot"><span>↑↓ navigate</span><span>↵ open</span><span>esc close</span></div>
+</dialog>
 </body>
-
 </html>
