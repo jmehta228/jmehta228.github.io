@@ -338,6 +338,7 @@ html[data-theme="light"] .theme-toggle .icon--moon { opacity: 1; transform: none
 .t-row__sum { margin-top: var(--s-2); max-width: 68ch; color: var(--text-muted); }
 .t-row__sum p + p { margin-top: var(--s-2); }
 .dash-list { margin-top: var(--s-2); display: grid; gap: 8px; max-width: 68ch; color: var(--text-muted); font-size: var(--fs-sm); }
+.dash-list strong { color: var(--text); font-weight: 600; }
 .dash-list li { position: relative; padding-left: var(--s-3); }
 .dash-list li::before { content: "—"; position: absolute; left: 0; color: var(--accent-ink); }
 .t-row .pill-list { margin-top: var(--s-2); }
