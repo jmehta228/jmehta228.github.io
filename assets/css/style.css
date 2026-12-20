@@ -281,6 +281,8 @@ html[data-theme="light"] .header:has(.nav-menu.show) {
 /* Modern Pill Navigation */
 .nav-desktop {
     display: flex;
+    position: relative;
+    left: 40px; /* nudge tabs right; increase/decrease to taste */
 }
 
 .header-actions {
