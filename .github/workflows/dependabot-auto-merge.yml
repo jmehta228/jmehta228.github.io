@@ -1,0 +1,40 @@
+name: Dependabot auto-merge
+
+# Approves Dependabot PRs and turns on auto-merge (squash). GitHub then merges each
+# one only after the repo's *required* status checks pass.
+#
+# One-time repo settings this relies on (the workflow can't set them):
+#   1. Settings -> General -> Pull Requests -> "Allow auto-merge"
+#   2. Settings -> Actions -> General -> "Allow GitHub Actions to create and approve pull requests"
+#   3. Settings -> Branches -> protect `main` and require status checks
+#      (checks, ESLint, npm audit, Playwright smoke tests, Lighthouse CI).
+#      Without required checks, auto-merge merges immediately.
+#
+# Major-version bumps are left for manual review (e.g. ESLint 10 broke `npm ci`).
+# To include them, delete the `if:` on the last step.
+
+on: pull_request_target
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  dependabot:
+    if: github.actor == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      # Reads PR metadata only; nothing from the PR is checked out or run.
+      - id: metadata
+        uses: dependabot/fetch-metadata@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Approve and enable auto-merge
+        if: steps.metadata.outputs.update-type != 'version-update:semver-major'
+        run: |
+          gh pr review --approve "$PR_URL"
+          gh pr merge --auto --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
