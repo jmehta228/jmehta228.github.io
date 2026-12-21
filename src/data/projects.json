@@ -1,0 +1,251 @@
+[
+  {
+    "title": "TasteSearch",
+    "href": "/project/tastesearch",
+    "external": false,
+    "ariaLabel": "View TasteSearch project details",
+    "cats": [
+      "mobile",
+      "ai"
+    ],
+    "delay": "80ms",
+    "cat": "Mobile",
+    "mono": "TS",
+    "desc": [
+      "TasteSearch is an AI-powered iOS restaurant discovery app built with SwiftUI, Google Places API, and Gemini AI that helps users find restaurants based on specific dishes and dietary preferences. Features include intelligent review analysis for dish extraction, multi-filter search with location radius and price range controls, SwiftData persistence for favorites and search history, and Keychain-secured authentication. The app offers dietary preference matching (Halal, Vegan, Gluten-Free, etc.), live Google Maps integration with turn-by-turn directions, and AI-generated insights highlighting must-try dishes and sentiment analysis. The polished UI showcases glassmorphic design, animated mesh gradients, and dark/light theme support—empowering users to discover hidden gems and make informed dining decisions with personalized, AI-enhanced recommendations."
+    ],
+    "pills": [
+      "Swift",
+      "SwiftUI",
+      "SwiftData",
+      "Gemini AI"
+    ]
+  },
+  {
+    "title": "SubTracker",
+    "href": "https://github.com/jmehta228/SubTracker",
+    "external": true,
+    "ariaLabel": "View SubTracker on GitHub (opens in a new tab)",
+    "cats": [
+      "fullstack"
+    ],
+    "delay": "0ms",
+    "cat": "Full-stack",
+    "mono": "ST",
+    "desc": [
+      "SubTracker is a full-stack subscription management app built with Angular 20, Express.js, and MongoDB that helps users track and analyze recurring subscriptions. Features include JWT authentication, CRUD operations for subscriptions with automatic billing cycle calculations, Chart.js analytics for spending visualization, and Plaid API integration for automatic subscription detection from bank transactions. The responsive UI offers dark/light themes, real-time due date alerts, and a modern glassmorphic design—empowering users to control subscription spending and avoid unwanted renewals."
+    ],
+    "pills": [
+      "JavaScript",
+      "TypeScript",
+      "Express.js",
+      "Angular",
+      "Node.js",
+      "Chart.js",
+      "MongoDB"
+    ]
+  },
+  {
+    "title": "SimpleChatAI",
+    "href": "https://github.com/jmehta228/SimpleChatAI",
+    "external": true,
+    "ariaLabel": "View SimpleChatAI on GitHub (opens in a new tab)",
+    "cats": [
+      "ai",
+      "data"
+    ],
+    "delay": "80ms",
+    "cat": "AI / ML",
+    "mono": "SC",
+    "desc": [
+      "The SimpleChatAI, AI agent, is a lightweight conversational AI application built with Python, Streamlit, MySQLWorkbench, and GeminiAI API. It features a secure login and registration system with password hashing, persistent conversation memory stored in a database, and an interactive web-based chat interface. Conversations are saved with timestamps and roles, allowing users to resume past sessions seamlessly. The project demonstrates how to combine authentication, database-backed memory, and a Streamlit UI into a functional AI assistant, while maintaining a modular structure for future enhancements such as multi-agent workflows, analytics, or migration to cloud databases."
+    ],
+    "pills": [
+      "Python",
+      "Streamlit",
+      "MySQLWorkbench",
+      "Gemini AI",
+      "AI Agent"
+    ]
+  },
+  {
+    "title": "Task Manager",
+    "href": "https://github.com/jmehta228/Task-Manager",
+    "external": true,
+    "ariaLabel": "View Task Manager on GitHub (opens in a new tab)",
+    "cats": [
+      "fullstack"
+    ],
+    "delay": "0ms",
+    "cat": "Full-stack",
+    "mono": "TM",
+    "desc": [
+      "The Task Manager web application is a full-stack project built using React for the frontend, Java/Spring Boot for the backend, and MongoDB for the database. The web app allows users to register, log in, and manage their personal tasks, including adding, viewing, completing, and deleting tasks. Each user's data is securely stored and isolated, ensuring personalized task tracking. The application is designed with a responsive UI, RESTful API architecture, and secure data handling practices to provide a smooth and intuitive user experience."
+    ],
+    "pills": [
+      "Java",
+      "Spring Boot",
+      "Rest API",
+      "React",
+      "JavaScript",
+      "CSS",
+      "MongoDB"
+    ]
+  },
+  {
+    "title": "Stock Price Prediction",
+    "href": "https://github.com/jmehta228/Stock-Price-Prediction/tree/main",
+    "external": true,
+    "ariaLabel": "View Stock Price Prediction on GitHub (opens in a new tab)",
+    "cats": [
+      "ai",
+      "data"
+    ],
+    "delay": "80ms",
+    "cat": "AI / ML",
+    "mono": "SP",
+    "desc": [
+      "This project focuses on predicting stock prices using machine learning techniques, comparing traditional linear regression with deep learning models such as LSTMs. Historical stock data is collected through the yfinance API, preprocessed, and then split into training and testing sets to evaluate model performance. Visualization tools like matplotlib are used to display trends, actual vs. predicted prices, and performance metrics such as MAE and RMSE. The project demonstrates how AI can be applied to time series forecasting and provides insights into the effectiveness of different modeling approaches for financial prediction."
+    ],
+    "pills": [
+      "Python",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "TensorFlow",
+      "yfinance API"
+    ]
+  },
+  {
+    "title": "Brain Tumor Classification",
+    "href": "https://github.com/jmehta228/Brain-Tumor-Classification",
+    "external": true,
+    "ariaLabel": "View Brain Tumor Classification on GitHub (opens in a new tab)",
+    "cats": [
+      "ai",
+      "data"
+    ],
+    "delay": "0ms",
+    "cat": "AI / ML",
+    "mono": "BT",
+    "desc": [
+      "This project applies machine learning techniques to classify brain tumors from MRI images, leveraging a publicly available dataset from Kaggle containing four categories: glioma, meningioma, pituitary, and no tumor. The workflow involves preprocessing steps such as resizing and flattening images to prepare them for model training, followed by applying the K-Nearest Neighbors (k-NN) algorithm for classification. Model performance is systematically evaluated using metrics including accuracy, precision, recall, and F1-score, while confusion matrices and heatmaps provide clear visual insights into classification strengths and weaknesses. Beyond demonstrating the potential of relatively simple models like k-NN in medical imaging tasks, this project highlights the importance of preprocessing, parameter tuning, and evaluation techniques in achieving reliable results.",
+      "Following the initial k-NN baseline for brain tumor classification, the project was expanded to include additional machine learning and deep learning approaches to strengthen model comparison and improve predictive performance. A Decision Tree model was introduced to provide an interpretable baseline and assess how effectively rule-based splits can separate MRI-based features. A Random Forest implementation followed to improve generalization and reduce overfitting by aggregating predictions across many trees. Finally, a Convolutional Neural Network (CNN) pipeline was added to learn hierarchical spatial features directly from MRI images, enabling end-to-end feature extraction and classification. These updates broaden the project from a single baseline model into a more comprehensive evaluation of classical ML, ensemble methods, and deep learning."
+    ],
+    "pills": [
+      "Python",
+      "K-NN",
+      "OpenCV",
+      "Scikit-learn",
+      "Jupyter Notebook"
+    ]
+  },
+  {
+    "title": "Sales and Profitability Dashboard",
+    "href": "https://github.com/jmehta228/Sales-Profitability-Dashboard",
+    "external": true,
+    "ariaLabel": "View Sales and Profitability Dashboard on GitHub (opens in a new tab)",
+    "cats": [
+      "data"
+    ],
+    "delay": "80ms",
+    "cat": "Data",
+    "mono": "SD",
+    "desc": [
+      "The project delivered an Interactive Sales & Profitability Dashboard that transformed raw Excel data into business insights through a full ETL pipeline. Python automated the extraction, transformation, and loading (ETL) of product, order, and customer data into a structured MySQL data warehouse, with dimensional models built for efficient querying. SQL views calculated key metrics such as total revenue, gross profit, gross margin, average order value, and units sold, ensuring accurate financial reporting. An interactive Streamlit dashboard visualized KPIs with dynamic charts, filters, and drill-down capabilities, providing stakeholders with a clear view of performance trends."
+    ],
+    "pills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Streamlit",
+      "Data Visualization",
+      "Interactive Dashboard",
+      "Business/Data Analytics"
+    ]
+  },
+  {
+    "title": "Patient System Application",
+    "href": "https://github.com/jmehta228/Patient-System-Application",
+    "external": true,
+    "ariaLabel": "View Patient System Application on GitHub (opens in a new tab)",
+    "cats": [
+      "fullstack"
+    ],
+    "delay": "0ms",
+    "cat": "Full-stack",
+    "mono": "PS",
+    "desc": [
+      "This Java-based patient management system uses a Swing GUI and SQL database integration to provide an interactive and efficient platform for handling patient records. Key features include secure login, data validation, advanced search, and full CRUD functionality. The system ensures reliable data storage and retrieval while offering a user-friendly interface. It builds on a previous version by adding a graphical interface, greatly enhancing usability and operational efficiency in healthcare settings."
+    ],
+    "pills": [
+      "Java",
+      "Java Swing",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Client Server Chat Application",
+    "href": "https://github.com/jmehta228/Client-Server-Chat-Application",
+    "external": true,
+    "ariaLabel": "View Client Server Chat Application on GitHub (opens in a new tab)",
+    "cats": [
+      "systems"
+    ],
+    "delay": "80ms",
+    "cat": "Systems",
+    "mono": "CS",
+    "desc": [
+      "This program is a simple TCP-based client-server chat application written in C, where a client can connect to a server and exchange messages interactively. The server, implemented in server.c and server.h, initializes a socket, binds to a specified address and port (9001), and waits for client connections. When a client connects, the server enters a message exchange loop, allowing both sides to send messages until either sends \"exit\" or disconnects. The client, implemented in client.c and client.h, establishes a connection to the server and records both sent and received messages in a transcript.txt file. The program handles socket creation, connection management, message exchange, and cleanup, making it a straightforward example of TCP communication between a client and server."
+    ],
+    "pills": [
+      "C",
+      "Unix",
+      "TCP/IP",
+      "Sockets"
+    ]
+  },
+  {
+    "title": "Simple Data Pipeline",
+    "href": "https://github.com/jmehta228/Simple-Data-Pipeline",
+    "external": true,
+    "ariaLabel": "View Simple Data Pipeline on GitHub (opens in a new tab)",
+    "cats": [
+      "data"
+    ],
+    "delay": "0ms",
+    "cat": "Data",
+    "mono": "DP",
+    "desc": [
+      "The Python program retrieves real-time weather data from the WeatherAPI, processes it, and stores it in a MySQL database using an ETL (Extract, Transform, Load) approach. First, the getAPIResponse function extracts data by sending a GET request to the API, returning the JSON response if successful. Next, getAPIInfo transforms this JSON data by parsing and organizing relevant information (such as local time, location, temperature, and wind speed) into a list format. Finally, the transferToDatabase function loads the transformed data into a MySQL database named \"WeatherData\" by executing an SQL insert command. The main function integrates these steps, constructs the API URL, and prompts the user for a city or zipcode to retrieve weather data. The Python program is modular, with clear separation of the ETL stages, enabling efficient data processing and easy maintenance."
+    ],
+    "pills": [
+      "Python",
+      "Rest API",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Animal ScrapBook",
+    "href": "https://github.com/jmehta228/AnimalScrapBook",
+    "external": true,
+    "ariaLabel": "View Animal ScrapBook on GitHub (opens in a new tab)",
+    "cats": [
+      "mobile",
+      "ai"
+    ],
+    "delay": "80ms",
+    "cat": "Mobile",
+    "mono": "AS",
+    "desc": [
+      "To shortly describe the application for the final project for iOS App Development, my teammate and I essentially wanted to create an animal scrapbook app. The basis of this app will implement an apple developer provided createML model which will use the dataset to essentially classify an animal somebody takes a picture of in our app. The animal will then be recorded in an archive, also including how many times that certain animal has been captured. The app implements UIIMagePicker to classify whatever animal you take a picture of. The app will also implement notifications to remind the user to get on the app and do their daily animal finding. The goal of this app is to have the user collect animals and learn about ones they don't know about in a digital way."
+    ],
+    "pills": [
+      "Swift",
+      "UIKit",
+      "CreateML"
+    ]
+  }
+]
