@@ -19,7 +19,6 @@ export default function Resume() {
                 <p className="eyebrow group-label reveal">Contact Information</p>
                 <div className="timeline"><div className="t-row reveal" style={{"--d": "0ms"}}><div className="t-row__meta"><span className="mono">Contact</span><span className="mono">Get in touch</span></div><div><div className="kv">
                     <a href="mailto:mehtajaisal05@gmail.com">mehtajaisal05@gmail.com</a>
-                    <a href="tel:+1-847-877-3254">+1 (847) 877-3254</a>
                     <a href="https://www.linkedin.com/in/jaisal-mehta/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jaisal-mehta</a>
                     <a href="https://github.com/jmehta228" target="_blank" rel="noopener noreferrer">github.com/jmehta228</a>
                 </div></div></div></div>
