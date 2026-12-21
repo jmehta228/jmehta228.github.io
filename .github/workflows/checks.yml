@@ -23,6 +23,8 @@ jobs:
           args: >-
             --no-progress
             --root-dir "${{ github.workspace }}"
+            --fallback-extensions html
+            --exclude 'formsubmit\.co'
             --accept 200,201,204,301,302,403,429,999
             './**/*.html'
           fail: true
