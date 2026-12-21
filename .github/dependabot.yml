@@ -9,6 +9,13 @@ updates:
       # One PR for routine bumps instead of one per package.
       minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # eslint-plugin-react doesn't support ESLint 10 yet (npm ci fails on the peer
+      # dependency). Remove once it does.
+      - dependency-name: eslint
+        update-types: [version-update:semver-major]
+      - dependency-name: "@eslint/js"
+        update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
     directory: /
