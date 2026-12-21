@@ -17,6 +17,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Build site
+        run: npm ci && npm run build
+
       - name: Check links (local files and external URLs)
         uses: lycheeverse/lychee-action@v2
         with:
@@ -24,13 +32,13 @@ jobs:
           # formsubmit.co is the contact form's POST endpoint, so a GET check always returns 405.
           args: >-
             --no-progress
-            --root-dir "${{ github.workspace }}"
+            --root-dir "${{ github.workspace }}/dist"
             --fallback-extensions html
             --exclude 'formsubmit\.co'
             --exclude 'github\.com/jmehta228/TasteSearch$'
             --accept 200,201,204,301,302,403,429,999
-            './**/*.html'
+            './dist/**/*.html'
           fail: true
 
       - name: Validate HTML
-        run: npx --yes html-validate "*.html" "project/*.html"
+        run: npx --yes html-validate "dist/*.html" "dist/project/*.html"

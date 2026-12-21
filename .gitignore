@@ -2,3 +2,8 @@
 .idea/
 .dist/
 node_modules/
+dist/
+.ssr/
+playwright-report/
+test-results/
+.lighthouseci/

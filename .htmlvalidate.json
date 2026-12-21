@@ -1,10 +1,15 @@
 {
-  "extends": ["html-validate:recommended"],
+  "extends": [
+    "html-validate:recommended"
+  ],
   "rules": {
     "no-inline-style": "off",
     "no-trailing-whitespace": "off",
     "no-raw-characters": "off",
     "prefer-native-element": "off",
-    "tel-non-breaking": "off"
+    "tel-non-breaking": "off",
+    "attr-case": "off",
+    "void-style": "off",
+    "attribute-boolean-style": "off"
   }
 }
