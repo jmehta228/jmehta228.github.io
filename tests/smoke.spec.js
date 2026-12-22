@@ -89,8 +89,8 @@ test("mobile menu opens, navigates and closes", async ({ page }) => {
     await expect(page.locator("#mobile-nav")).not.toHaveClass(/open/);
 });
 
-test("contact form posts to formsubmit and shows a success message", async ({ page }) => {
-    await page.route("https://formsubmit.co/**", (route) => route.fulfill({ status: 200, contentType: "application/json", body: '{"success":"true"}' }));
+test("contact form posts to /api/contact and shows a success message", async ({ page }) => {
+    await page.route("**/api/contact", (route) => route.fulfill({ status: 200, contentType: "application/json", body: '{"success":"true"}' }));
     await page.goto("/");
     await page.locator("#cf-name").fill("Test User");
     await page.locator("#cf-email").fill("test@example.com");

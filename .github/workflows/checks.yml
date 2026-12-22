@@ -29,12 +29,12 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # TODO: remove the TasteSearch exclude once that repo is public (it 404s while private).
-          # formsubmit.co is the contact form's POST endpoint, so a GET check always returns 405.
+          # /api/contact is the contact form's POST endpoint (served by the Worker, not a file in dist).
           args: >-
             --no-progress
             --root-dir "${{ github.workspace }}/dist"
             --fallback-extensions html
-            --exclude 'formsubmit\.co'
+            --exclude '/api/contact$'
             --exclude 'github\.com/jmehta228/TasteSearch$'
             --accept 200,201,204,301,302,403,429,999
             './dist/**/*.html'
