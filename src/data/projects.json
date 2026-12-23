@@ -228,6 +228,26 @@
     ]
   },
   {
+    "title": "Asteroids",
+    "href": "https://github.com/jmehta228/Asteroids",
+    "external": true,
+    "ariaLabel": "View Asteroids on GitHub (opens in a new tab)",
+    "cats": [
+      "game dev"
+    ],
+    "delay": "80ms",
+    "cat": "Game Dev",
+    "mono": "A",
+    "desc": [
+      "A C# and Unity 2022.3 arcade game recreating Asteroids: players control a thrusting ship, shoot bullets, destroy randomly spawned asteroids, split large asteroids into smaller ones, and compete through a score-and-lives system."
+    ],
+    "pills": [
+      "C#",
+      "Unity",
+      "Game Dev"
+    ]
+  },
+  {
     "title": "Animal ScrapBook",
     "href": "https://github.com/jmehta228/AnimalScrapBook",
     "external": true,
@@ -236,7 +256,7 @@
       "mobile",
       "ai"
     ],
-    "delay": "80ms",
+    "delay": "0ms",
     "cat": "Mobile",
     "mono": "AS",
     "desc": [

@@ -9,6 +9,7 @@ const FILTERS = [
     ["ai", "AI / ML"],
     ["data", "Data"],
     ["systems", "Systems"],
+    ["game dev", "Game Dev"]
 ];
 
 // Category filter buttons, result count and the card grid for the Projects page.
