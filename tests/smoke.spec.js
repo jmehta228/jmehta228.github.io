@@ -40,12 +40,12 @@ test("navigates between pages without a full reload", async ({ page }) => {
 
 test("project filters update the cards and the count", async ({ page }) => {
     await page.goto("/projects");
-    await expect(page.locator(".filters__count")).toHaveText("11 projects");
+    await expect(page.locator(".filters__count")).toHaveText("12 projects");
     await page.getByRole("button", { name: "Mobile" }).click();
     await expect(page.locator(".filters__count")).toHaveText("2 projects");
     await expect(page.locator(".project-card:visible")).toHaveCount(2);
     await page.getByRole("button", { name: "All", exact: true }).click();
-    await expect(page.locator(".project-card:visible")).toHaveCount(11);
+    await expect(page.locator(".project-card:visible")).toHaveCount(12);
 });
 
 test("'Read more' expands a clamped project description", async ({ page }) => {
